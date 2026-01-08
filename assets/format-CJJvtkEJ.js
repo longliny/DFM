@@ -1,0 +1,1 @@
+function o(t){const r=Number(t);return isNaN(r)?"0.00":r.toFixed(2)}function i(t){const r=Number(t);return isNaN(r)?"￥0.00":`￥${r.toFixed(2)}`}function u(t,r){if(r===0)return"0%";const e=t/r*100;return Number.isInteger(e)?`${e}%`:`${parseFloat(e.toFixed(2))}%`}export{i as a,u as b,o as f};

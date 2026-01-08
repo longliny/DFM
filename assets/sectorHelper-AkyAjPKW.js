@@ -1,0 +1,1 @@
+import{ab as u,f as o,di as s}from"./install-ByB86CeR.js";function c(e,a,n){var r=e.get("borderRadius");if(r==null)return n?{cornerRadius:0}:null;u(r)||(r=[r,r,r,r]);var i=Math.abs(a.r||0-a.r0||0);return{cornerRadius:o(r,function(t){return s(t,i)})}}export{c as g};

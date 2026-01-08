@@ -1,0 +1,1 @@
+import{_ as o,h as t,c,o as r,j as s}from"./index-CxEkIifR.js";const n={},a={class:"tdesign-wrapper"};function _(d,p){const e=t("router-view");return r(),c("div",a,[s(e)])}const l=o(n,[["render",_],["__scopeId","data-v-03c38801"]]);export{l as default};
